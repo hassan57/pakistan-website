@@ -10,7 +10,7 @@ function eventTemplate(event) {
 function techTemplate(tech) {
   return `
     <div class="card">
-      <h3>${tech.name}</h3>
+      <h3>${tech.name}123</h3>
       <p>${tech.description}</p>
     </div>
   `;
