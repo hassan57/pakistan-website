@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Dial-up Internet",
+    "description": "The earliest form of internet access using telephone lines and modems, known for its distinct connecting sound."
+  },
+  {
+    "name": "DSL Internet",
+    "description": "Digital Subscriber Line technology that brought broadband to homes over existing copper telephone lines."
+  },
+  {
+    "name": "Wimax",
+    "description": "A wireless broadband technology that was widely used in Pakistan before the advent of widespread 4G."
+  },
+  {
+    "name": "3G/4G",
+    "description": "High-speed mobile data that enabled the mobile app economy and video streaming on the go."
+  },
+  {
+    "name": "FTTH (Fiber to the Home)",
+    "description": "The gold standard of internet connectivity, providing ultra-high speeds via fiber optic cables directly into homes."
+  },
+  {
+    "name": "Satellite Internet",
+    "description": "Used in remote areas of Pakistan where traditional infrastructure is unavailable, now evolving with low-earth orbit constellations."
+  }
+]

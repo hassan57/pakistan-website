@@ -1,0 +1,37 @@
+[
+  {
+    "year": "1995",
+    "title": "Internet Introduced in Pakistan",
+    "description": "The internet was introduced in Pakistan in 1995 through PTCL. Early connections used dial-up technology and were mainly used by universities and businesses. This marked the beginning of Pakistan’s digital transformation."
+  },
+  {
+    "year": "2000",
+    "title": "Growth of Internet Service Providers",
+    "description": "After the internet was introduced, several private ISPs began operating in Pakistan. Companies like BrainNet and CyberNet expanded internet services to homes and businesses. This increased competition and improved internet availability."
+  },
+  {
+    "year": "2005",
+    "title": "Launch of Broadband",
+    "description": "Broadband internet was introduced in the early 2000s, replacing slow dial-up connections. It allowed users to access the internet at much higher speeds. Broadband made online services, downloads, and multimedia usage easier."
+  },
+  {
+    "year": "2010",
+    "title": "Social Media Boom",
+    "description": "With better internet access, platforms like Facebook, YouTube, and Twitter became extremely popular in Pakistan. Social media changed how people communicate, share information, and conduct online businesses."
+  },
+  {
+    "year": "2014",
+    "title": "3G and 4G Launch",
+    "description": "In 2014, Pakistan launched 3G and 4G mobile internet services. This greatly improved internet speed on smartphones and enabled millions of people to access the internet anywhere."
+  },
+  {
+    "year": "2020",
+    "title": "The Remote Work Shift",
+    "description": "During the COVID-19 pandemic, remote work and online education became common. Many businesses, universities, and schools started using digital platforms for communication and collaboration."
+  },
+  {
+    "year": "2024",
+    "title": "Fiber Optic Expansion",
+    "description": "Fiber optic internet has expanded rapidly in recent years in Pakistan. It provides ultra-fast and stable internet connections for homes and businesses. This technology supports streaming, online gaming, and cloud services."
+  }
+]
